@@ -1,0 +1,44 @@
+Node:
+
+REPL
+-----
+    -> R(Read)
+    -> E(Eval)
+    -> P(Print)
+    -> L(Loop)
+
+-----------------------------------------
+Node runs  on server --- not in browser
+-----------------------------------------
+
+Built-in modules
+----------------
+    -> OS
+        -> to work all about with our system. learn more -> https://nodejs.org/docs/latest/api/os.html#osfreemem
+    -> PATH
+        -> to work all about our file, directory... path related. learn more -> https://nodejs.org/docs/latest/api/path.html
+    -> FS (file system)
+        -> all relate to file like read , write,... see in fs.js file.
+    -> HTTP
+        -> see http.js 
+        -> how to create server, how to run server(just typing node filename in cli(terminal)) 
+        -> learn in - https://nodejs.org/docs/latest/api/http.html
+
+
+Local modules
+------------
+    -> create own modules(just like functions)
+
+    -> exporting modules
+        -> module.exports = {functionname1 , functionname2....}
+
+    -> importing in another file
+        -> const {....} = require(file_path)
+
+
+
+
+Express js
+----------
+    -> popular node js frame work
+
